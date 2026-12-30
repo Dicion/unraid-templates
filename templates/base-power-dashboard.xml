@@ -1,0 +1,32 @@
+<?xml version="1.0"?>
+<Container version="2">
+  <Name>base-power-dashboard</Name>
+  <Repository>ghcr.io/dicion/base-power-dashboard:latest</Repository>
+  <Registry>https://github.com/Dicion/base-power-dashboard/pkgs/container/base-power-dashboard</Registry>
+  <Network>bridge</Network>
+  <Shell>bash</Shell>
+  <Privileged>false</Privileged>
+  <Support>https://github.com/Dicion/base-power-dashboard/issues</Support>
+  <Project>https://github.com/Dicion/base-power-dashboard</Project>
+  <ReadMe>https://github.com/Dicion/base-power-dashboard#readme</ReadMe>
+  <Overview>A local web dashboard for a Base Power home battery. It shows power, charge, backup time, outages, grid voltage, energy use and cost, keeps its own history, and works on a wall tablet, a phone or a desktop. It can also show a car charger, pause the car during an outage, and tell IFTTT when the power goes out and comes back.
+
+It starts with demo data. To see your own: click the container's icon, choose Console, type  python -m app.login  and press Enter. Give your email and the code Base sends you, then restart the container. Everything else is on the dashboard, under System, then Settings.
+
+The dashboard has no login of its own, so keep it on your home network. Unofficial, and not affiliated with Base Power.</Overview>
+  <Requires>A home battery from Base Power, and the email address of your account with them. Without one you can only look at the demo.</Requires>
+  <Category>HomeAutomation: Tools:Utilities</Category>
+  <ExtraSearchTerms>energy electricity outage solar ev charger openevse wallbox tesla grizzl-e emporia ifttt backup power</ExtraSearchTerms>
+  <License>MIT</License>
+  <Icon>https://raw.githubusercontent.com/Dicion/unraid-templates/main/images/base-power-dashboard.png</Icon>
+  <Screenshot>https://raw.githubusercontent.com/Dicion/base-power-dashboard/main/images/01-overview.png</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/Dicion/base-power-dashboard/main/images/02-power.png</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/Dicion/base-power-dashboard/main/images/04-grid.png</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/Dicion/base-power-dashboard/main/images/06-ev.png</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/Dicion/base-power-dashboard/main/images/11-overview-dark.png</Screenshot>
+  <WebUI>http://[IP]:[PORT:8080]</WebUI>
+  <TailscaleStateDir>/app/data/.tailscale_state</TailscaleStateDir>
+  <Config Name="Web page port" Target="8080" Default="8080" Mode="tcp" Description="The port to open the dashboard on. Change it if something else uses 8080." Type="Port" Display="always" Required="true" Mask="false">8080</Config>
+  <Config Name="Settings" Target="/app/config" Default="/mnt/user/appdata/base-power-dashboard/config" Mode="rw" Description="Your settings and your Base login. Keep this folder private." Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/base-power-dashboard/config</Config>
+  <Config Name="History" Target="/app/data" Default="/mnt/user/appdata/base-power-dashboard/data" Mode="rw" Description="The history it records. Not the same folder as Settings." Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/base-power-dashboard/data</Config>
+</Container>
