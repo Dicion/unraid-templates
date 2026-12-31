@@ -11,7 +11,7 @@
   <ReadMe>https://github.com/Dicion/base-power-dashboard#readme</ReadMe>
   <Overview>A local web dashboard for a Base Power home battery. It shows power, charge, backup time, outages, grid voltage, energy use and cost, keeps its own history, and works on a wall tablet, a phone or a desktop. It can also show a car charger, pause the car during an outage, and tell IFTTT when the power goes out and comes back.
 
-It starts with demo data. To see your own: click the container's icon, choose Console, type  python -m app.login  and press Enter. Give your email and the code Base sends you, then restart the container. Everything else is on the dashboard, under System, then Settings.
+Open it with WebUI. The first page asks for the email address of your Base account and the code Base sends you, or lets you look around with demo data. Everything else is on the dashboard, under System, then Settings.
 
 The dashboard has no login of its own, so keep it on your home network. Unofficial, and not affiliated with Base Power.</Overview>
   <Requires>A home battery from Base Power, and the email address of your account with them. Without one you can only look at the demo.</Requires>
